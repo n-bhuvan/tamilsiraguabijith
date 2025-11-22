@@ -31,19 +31,19 @@ const stats = [
 
 // Image paths - place your images in public/images/ folder
 const galleryImages = [
-  '/images/outdoor-community.jpg', // Outdoor scene with children playing
-  '/images/classroom-gathering.jpg', // Classroom scene with children and adults
-  '/images/women-teal-wall.jpg', // Four women against teal wall
+  './images/Screenshot 2025-11-12 221831.jpg', // Outdoor scene with children playing
+  './images/Screenshot 2025-11-12 215908.jpg', // Classroom scene with children and adults
+  './images/Screenshot 2025-11-12 221516.jpg', // Four women against teal wall
 ]
 
-const heroImage = '../images/Screenshot 2025-11-12 174122.jpg' // Large group photo in front of green building
-const magazineImage = 'c:\Users\GN Maneesh\Downloads\png2jpg\Screenshot 2025-11-12 183335.jpg' // Promotional poster
-const busImage = '/images/students-bus.jpg' // Students in front of yellow bus
+const heroImage = './images/Screenshot 2025-11-12 174122.jpg' // Large group photo in front of green building
+const magazineImage = './images/Screenshot 2025-11-12 183335.jpg' // Promotional poster
+const busImage = './images/Screenshot 2025-11-12 182218.jpg' // Students in front of yellow bus
 
 export default function App() {
   return (
     <div className="page-shell">
-      <header className="hero" style={{ backgroundImage: `url(${heroImage})` }}>
+      <header className="hero" style={{ backgroundImage: `url("${heroImage}")`}}>
         <nav className="nav">
           <div className="logo">Siragu Alumni</div>
           <ul>
